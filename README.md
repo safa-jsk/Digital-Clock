@@ -1,4 +1,4 @@
-# Digital Clock / Alarm / Stopwatch / Timer (EMU8086, Real-Mode)
+# Digital Clock
 
 A single-file 8086 assembly program for **EMU8086** that implements a console-only digital time suite:
 
